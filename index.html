@@ -856,7 +856,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     <!-- HEADER BRANDING PT BAROKAH SINERGI UTAMA -->
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
-            <div class="flex items-center gap-3 cursor-pointer" onclick="setView(&#39;catalog&#39;)">
+            <div class="flex items-center gap-3 cursor-pointer" onclick="setView('catalog')">
                 <div id="brand-logo-container">
                 <svg viewBox="0 0 430 96" class="h-12 sm:h-14 w-auto select-none" xmlns="http://www.w3.org/2000/svg">
                     <g transform="translate(4, 8)">
@@ -867,25 +867,25 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                         <path d="M24 58 C23 48, 29 41, 37 37 C32 44, 30 51, 31 58 Z" fill="#145861"></path>
                     </g>
                     <line x1="72" y1="12" x2="72" y2="84" stroke="#9E9968" stroke-width="3.2" stroke-linecap="round"></line>
-                    <text x="84" y="38" fill="#1E7E8B" font-family="&#39;Cinzel&#39;, Georgia, serif" font-size="22" font-weight="700" letter-spacing="0.4">PT BAROKAH SINERGI UTAMA</text>
+                    <text x="84" y="38" fill="#1E7E8B" font-family="Cinzel, Georgia, serif" font-size="22" font-weight="700" letter-spacing="0.4">PT BAROKAH SINERGI UTAMA</text>
                     <line x1="84" y1="45" x2="422" y2="45" stroke="#9E9968" stroke-width="2.2"></line>
-                    <text x="253" y="65" text-anchor="middle" fill="#8F8957" font-family="&#39;Cormorant Garamond&#39;, Georgia, serif" font-size="19" font-style="italic" font-weight="700">General Trading &amp; Supplies</text>
-                    <text x="253" y="83" text-anchor="middle" fill="#1E7E8B" font-family="&#39;Plus Jakarta Sans&#39;, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.2">UNIT USAHA KOPERASI KOPERTIM</text>
+                    <text x="253" y="65" text-anchor="middle" fill="#8F8957" font-family="Cormorant Garamond, Georgia, serif" font-size="19" font-style="italic" font-weight="700">General Trading &amp; Supplies</text>
+                    <text x="253" y="83" text-anchor="middle" fill="#1E7E8B" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.2">UNIT USAHA KOPERASI KOPERTIM</text>
                 </svg></div>
             </div>
 
             <div class="flex items-center gap-2 flex-wrap">
                 <nav class="flex items-center bg-slate-100 p-1 rounded-xl border border-slate-200 overflow-x-auto">
-                    <button onclick="setView(&#39;catalog&#39;)" id="nav-catalog" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all bg-bsuTeal text-white shadow-sm flex items-center gap-1.5 whitespace-nowrap" fdprocessedid="a2714n">
+                    <button onclick="setView(catalog)" id="nav-catalog" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all bg-bsuTeal text-white shadow-sm flex items-center gap-1.5 whitespace-nowrap" fdprocessedid="a2714n">
                         <i class="fa-solid fa-gavel"></i>
                         <span>Katalog 10 Unit</span>
                         <span id="catalog-count-badge" class="bg-white/20 text-white text-[11px] px-1.5 rounded-full font-mono">10</span>
                     </button>
-                    <button onclick="setView(&#39;terms&#39;)" id="nav-terms" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition-all flex items-center gap-1.5 whitespace-nowrap" fdprocessedid="ngr2p">
+                    <button onclick="setView(terms)" id="nav-terms" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition-all flex items-center gap-1.5 whitespace-nowrap" fdprocessedid="ngr2p">
                         <i class="fa-solid fa-file-contract"></i>
                         <span>Ketentuan &amp; Persetujuan</span>
                     </button>
-                    <button onclick="setView(&#39;rekap&#39;)" id="nav-rekap" class="hidden px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition-all flex items-center gap-1.5 whitespace-nowrap">
+                    <button onclick="setView(rekap)" id="nav-rekap" class="hidden px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition-all flex items-center gap-1.5 whitespace-nowrap">
                         <i class="fa-solid fa-trophy"></i>
                         <span>Rekap Penawaran</span>
                         <span id="rekap-bids-badge" class="bg-slate-200 text-slate-700 text-[11px] px-1.5 rounded-full font-mono">0</span>
@@ -1004,7 +1004,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                         <div class="flex items-center justify-between gap-2 mb-1.5">
                             <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-bsuGold/20 border border-bsuGold/40 text-[#e4dfaf] text-[10px] font-bold uppercase tracking-wider">
                                 <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-                                Jadwal Live Auction (Zoom)
+                                Jadwal Lelang (Zoom) 
                             </span>
                             <span id="auction-status-pill" class="px-2.5 py-0.5 rounded-md text-[10px] font-extrabold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
                                 PRA-LELANG / PENDAFTARAN
@@ -1064,12 +1064,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     </div>
                     <i class="fa-solid fa-shield-check text-xl text-amber-300/70"></i>
                 </div>
-                <div class="bg-white/10 backdrop-blur border border-white/15 rounded-xl px-4 py-2.5 flex items-center justify-between">
-                    <div>
-                        <p class="text-[11px] text-slate-300">Penawaran Masuk</p>
-                        <p id="stat-total-bids" class="text-lg font-extrabold text-teal-300 font-mono">0 Bid</p>
-                    </div>
-                    <i class="fa-solid fa-gavel text-xl text-teal-300/70"></i>
+               
                 </div>
             </div>
         </div>
@@ -1081,11 +1076,10 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     <main id="catalog-view-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
             <div class="flex items-center gap-2 overflow-x-auto pb-1 md:pb-0">
-                <button onclick="setFilter(&#39;all&#39;)" data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-bsuTeal text-white shadow-sm whitespace-nowrap" fdprocessedid="douh0e">Semua Unit (10)</button>
-                <button onclick="setFilter(&#39;Grade B&#39;)" data-filter="Grade B" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 whitespace-nowrap" fdprocessedid="vobtod">Grade B (2)</button>
-                <button onclick="setFilter(&#39;Grade C&#39;)" data-filter="Grade C" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 whitespace-nowrap" fdprocessedid="iv52tf">Grade C (6)</button>
-                <button onclick="setFilter(&#39;Grade D&#39;)" data-filter="Grade D" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 whitespace-nowrap" fdprocessedid="z3j3dl">Grade D (2)</button>
-                <button onclick="setFilter(&#39;has-bids&#39;)" data-filter="has-bids" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 whitespace-nowrap" fdprocessedid="femh15">Sudah Ada Penawaran</button>
+                <button onclick="setFilter('all')" data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-bsuTeal text-white shadow-sm whitespace-nowrap" fdprocessedid="douh0e">Semua Unit (10)</button>
+                <button onclick="setFilter('Grade C')" data-filter="Grade C" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 whitespace-nowrap" fdprocessedid="vobtod">Grade C (9)</button>
+                <button onclick="setFilter('Grade D')" data-filter="Grade D" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 whitespace-nowrap" fdprocessedid="z3j3dl">Grade D (1)</button>
+                <button onclick="setFilter('has-bids')" data-filter="has-bids" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 whitespace-nowrap" fdprocessedid="femh15">Sudah Ada Penawaran</button>
             </div>
 
             <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
@@ -1178,7 +1172,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
                     <div class="px-5 pb-5 space-y-2">
                         <button onclick="openAuctionModal(1)" class="w-full py-2.5 px-4 rounded-xl font-bold text-sm transition-all flex items-center justify-center gap-2 bg-bsuTeal hover:bg-bsuTealDark text-white shadow-sm" fdprocessedid="bfueg">
-                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Ajukan Penawaran
+                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Pendaftaran Lelang
                         </button>
                         
                     </div>
@@ -1243,7 +1237,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
                     <div class="px-5 pb-5 space-y-2">
                         <button onclick="openAuctionModal(2)" class="w-full py-2.5 px-4 rounded-xl font-bold text-sm transition-all flex items-center justify-center gap-2 bg-bsuTeal hover:bg-bsuTealDark text-white shadow-sm" fdprocessedid="y2rey6">
-                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Ajukan Penawaran
+                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Pendaftaran Lelang
                         </button>
                         
                     </div>
@@ -1308,8 +1302,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
                     <div class="px-5 pb-5 space-y-2">
                         <button onclick="openAuctionModal(3)" class="w-full py-2.5 px-4 rounded-xl font-bold text-sm transition-all flex items-center justify-center gap-2 bg-bsuTeal hover:bg-bsuTealDark text-white shadow-sm" fdprocessedid="ptpbd">
-                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Ajukan Penawaran
-                        </button>
+                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Pendaftaran Lelang                        </button>
                         
                     </div>
                 </article>
@@ -1373,7 +1366,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
                     <div class="px-5 pb-5 space-y-2">
                         <button onclick="openAuctionModal(4)" class="w-full py-2.5 px-4 rounded-xl font-bold text-sm transition-all flex items-center justify-center gap-2 bg-bsuTeal hover:bg-bsuTealDark text-white shadow-sm" fdprocessedid="9ebljr">
-                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Ajukan Penawaran
+                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Pendaftaran Lelang
                         </button>
                         
                     </div>
@@ -1438,7 +1431,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
                     <div class="px-5 pb-5 space-y-2">
                         <button onclick="openAuctionModal(5)" class="w-full py-2.5 px-4 rounded-xl font-bold text-sm transition-all flex items-center justify-center gap-2 bg-bsuTeal hover:bg-bsuTealDark text-white shadow-sm" fdprocessedid="9ygq7n">
-                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Ajukan Penawaran
+                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Pendaftaran Lelang
                         </button>
                         
                     </div>
@@ -1503,7 +1496,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
                     <div class="px-5 pb-5 space-y-2">
                         <button onclick="openAuctionModal(6)" class="w-full py-2.5 px-4 rounded-xl font-bold text-sm transition-all flex items-center justify-center gap-2 bg-bsuTeal hover:bg-bsuTealDark text-white shadow-sm" fdprocessedid="qwsj3">
-                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Ajukan Penawaran
+                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Pendaftaran Lelang
                         </button>
                         
                     </div>
@@ -1568,7 +1561,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
                     <div class="px-5 pb-5 space-y-2">
                         <button onclick="openAuctionModal(7)" class="w-full py-2.5 px-4 rounded-xl font-bold text-sm transition-all flex items-center justify-center gap-2 bg-bsuTeal hover:bg-bsuTealDark text-white shadow-sm" fdprocessedid="piknlw">
-                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Ajukan Penawaran
+                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Pendaftaran Lelang
                         </button>
                         
                     </div>
@@ -1633,7 +1626,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
                     <div class="px-5 pb-5 space-y-2">
                         <button onclick="openAuctionModal(8)" class="w-full py-2.5 px-4 rounded-xl font-bold text-sm transition-all flex items-center justify-center gap-2 bg-bsuTeal hover:bg-bsuTealDark text-white shadow-sm" fdprocessedid="ckah5w">
-                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Ajukan Penawaran
+                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Pendaftaran Lelang
                         </button>
                         
                     </div>
@@ -1698,7 +1691,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
                     <div class="px-5 pb-5 space-y-2">
                         <button onclick="openAuctionModal(9)" class="w-full py-2.5 px-4 rounded-xl font-bold text-sm transition-all flex items-center justify-center gap-2 bg-bsuTeal hover:bg-bsuTealDark text-white shadow-sm" fdprocessedid="nwe2i3">
-                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Ajukan Penawaran
+                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Pendaftaran Lelang
                         </button>
                         
                     </div>
@@ -1763,7 +1756,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
                     <div class="px-5 pb-5 space-y-2">
                         <button onclick="openAuctionModal(10)" class="w-full py-2.5 px-4 rounded-xl font-bold text-sm transition-all flex items-center justify-center gap-2 bg-bsuTeal hover:bg-bsuTealDark text-white shadow-sm" fdprocessedid="8l2ax">
-                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Ajukan Penawaran
+                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Pendaftaran Lelang
                         </button>
                         
                     </div>
@@ -1784,12 +1777,12 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             <div class="bg-gradient-to-r from-slate-900 via-[#103840] to-slate-900 text-white p-6 sm:p-8 border-b-4 border-bsuGold">
                 <span class="px-3 py-1 rounded-full bg-bsuGold text-slate-950 text-xs font-extrabold uppercase tracking-wider">Dokumen Resmi Peserta Lelang</span>
                 <h2 class="text-xl sm:text-2xl font-extrabold mt-3">FORMULIR PERSETUJUAN PESERTA LELANG</h2>
-                <p class="text-sm font-bold text-teal-300 mt-1">LIVE ONLINE AUCTION BSU — Penjualan 10 Unit Motor Listrik Gesits G1</p>
+                <p class="text-sm font-bold text-teal-300 mt-1">Lelang Online BSU — Penjualan 10 Unit Motor Listrik Gesits G1</p>
                 <p class="text-xs text-slate-300 mt-2">Penyelenggara: <strong>BSU (Barokah Sinergi Utama) — Unit Usaha Koperasi Kopertim</strong></p>
             </div>
             <div id="terms-inline-content" class="p-6 sm:p-8 space-y-6 text-sm text-slate-700 leading-relaxed">
             <div class="bg-teal-50/80 border border-bsuTeal/30 rounded-2xl p-4 text-slate-800">
-                <p class="font-semibold">Dengan mendaftarkan diri sebagai peserta <strong>Live Online Auction BSU</strong>, saya menyatakan telah membaca, memahami, dan menyetujui seluruh mekanisme serta ketentuan lelang sebagai berikut:</p>
+                <p class="font-semibold">Dengan mendaftarkan diri sebagai peserta <strong>Lelang Online BSU</strong>, saya menyatakan telah membaca, memahami, dan menyetujui seluruh mekanisme serta ketentuan lelang sebagai berikut:</p>
             </div>
 
             <div class="space-y-2">
@@ -1856,7 +1849,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </div>
             <div class="px-6 sm:px-8 py-5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
                 <p class="text-xs text-slate-500">Persetujuan wajib dicentang pada formulir penawaran setiap unit.</p>
-                <button onclick="setView(&#39;catalog&#39;)" class="px-5 py-2.5 rounded-xl bg-bsuTeal hover:bg-bsuTealDark text-white text-xs sm:text-sm font-extrabold shadow">
+                <button onclick="setView(catalog)" class="px-5 py-2.5 rounded-xl bg-bsuTeal hover:bg-bsuTealDark text-white text-xs sm:text-sm font-extrabold shadow">
                     <i class="fa-solid fa-arrow-left mr-1.5"></i> Kembali ke Katalog Unit
                 </button>
             </div>
@@ -2166,7 +2159,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                         </div>
                     </div>
 
-                    <!-- Kolom Kanan: Harga Pembuka / Tertinggi & Formulir Pengajuan Penawaran -->
+                    <!-- Kolom Kanan: Formulir Pengajuan Penawaran -->
                     <div class="lg:col-span-5 p-5 sm:p-6 flex flex-col justify-between bg-white">
                         <div>
                             <div id="modal-price-box" class="bg-gradient-to-br from-teal-50 via-white to-amber-50/60 border-2 border-bsuTeal/30 rounded-2xl p-4 mb-4">
@@ -2198,7 +2191,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                             <!-- Formulir Penawaran -->
                             <div id="modal-bidding-controls">
                                 <h4 class="text-sm sm:text-base font-extrabold text-slate-900 mb-2.5 flex items-center gap-2">
-                                    <i class="fa-solid fa-file-signature text-bsuTeal"></i> Formulir Pengajuan Penawaran
+                                    <i class="fa-solid fa-file-signature text-bsuTeal"></i> 
                                 </h4>
 
                                 <form id="bid-submission-form" onsubmit="submitBidForm(event)" class="space-y-2.5">
@@ -2217,16 +2210,12 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                                         <div>
                                             <label class="block text-xs font-bold text-slate-700 mb-1">Email <span class="text-slate-400 font-normal">(opsional)</span></label>
                                             <input type="email" id="bidder-email" placeholder="nama@email.com" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm focus:outline-none focus:border-bsuTeal">
-                                        </div>
-                                        <div>
-                                            <label class="block text-xs font-bold text-slate-700 mb-1">Nilai penawaran (Rp) <span class="text-rose-500">*</span></label>
-                                            <input type="text" id="custom-bid-input" required="" oninput="formatBidInput(this)" placeholder="6.500.000" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm font-extrabold font-mono focus:outline-none focus:border-bsuTeal">
-                                        </div>
+                                        
                                     </div>
 
                                     <div>
                                         <label class="block text-xs font-bold text-slate-700 mb-1">Catatan <span class="text-slate-400 font-normal">(opsional)</span></label>
-                                        <textarea id="bidder-notes" rows="2" placeholder="Catatan tambahan jika ada..." class="w-full px-3 py-1.5 bg-white border border-slate-300 rounded-xl text-xs focus:outline-none focus:border-bsuTeal"></textarea>
+                                        <textarea id="bidder-notes" rows="3" placeholder="Catatan tambahan jika ada..." class="w-full px-3 py-1.5 bg-white border border-slate-300 rounded-xl text-xs focus:outline-none focus:border-bsuTeal"></textarea>
                                     </div>
 
                                     <!-- Checkbox Wajib Persetujuan Peserta Lelang -->
@@ -2246,7 +2235,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
                                     <div class="pt-1 space-y-2">
                                         <button type="submit" class="w-full py-2.5 px-5 bg-bsuTeal hover:bg-bsuTealDark text-white font-extrabold text-sm rounded-xl shadow-md flex items-center justify-center gap-2">
-                                            <i class="fa-solid fa-paper-plane"></i> Ajukan Penawaran
+                                            <i class="fa-solid fa-paper-plane"></i> Pendaftaran Lelang
                                         </button>
                                         <button type="button" onclick="sendOfferToWhatsApp(false)" class="w-full py-2 px-4 bg-slate-100 hover:bg-emerald-600 text-slate-700 hover:text-white border border-slate-200 font-bold text-xs rounded-xl transition-all flex items-center justify-center gap-2">
                                             <i class="fa-brands fa-whatsapp text-base"></i> Kirim Langsung ke WhatsApp Panitia
@@ -2403,7 +2392,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                             <label class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Predikat Grade *</label>
                             <select id="edit-grade" class="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-sm text-white">
                                 <option value="Grade A">Grade A (Sangat Baik)</option>
-                                <option value="Grade B">Grade B (Layak Pakai)</option>
                                 <option value="Grade C">Grade C (Perlu Servis)</option>
                                 <option value="Grade D">Grade D (Perlu Perbaikan Berat)</option>
                             </select>
@@ -2802,7 +2790,7 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
         const MAX_PHOTOS_PER_UNIT = 25;
         const MINUS_KEYWORDS = ['minus', 'rusak', 'pecah', 'retak', 'baret', 'putus', 'botak', 'mati', 'oblak', 'bocor'];
         const DEFAULT_AUCTION_DATETIME = '2026-12-04T13:00';
-        const DEFAULT_WA_NUMBER = '6285717376642';
+        const DEFAULT_WA_NUMBER = '6282136104942';
 
         // Konten Lengkap Formulir Persetujuan Peserta Lelang (Pasal A - E)
         const TERMS_AGREEMENT_HTML = `
@@ -2878,14 +2866,14 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
             return [
                 { id: 1, lotNumber: 'LOT #01', name: 'Gesits G1', plate: 'L 6514 VF', odometer: '12.450 KM', soh: 82, grade: 'Grade C', roadworthy: 'Perlu Servis', batteryStatus: '2 Baterai (SOH 82%)', startPrice: 6500000, currentBid: 6500000, bidStep: 100000, docs: 'STNK & BPKB Lengkap', notes: 'Ban depan retak halus, cover speedometer baret, kampas rem depan tipis.', isClosed: false, photos: [], bids: [] },
                 { id: 2, lotNumber: 'LOT #02', name: 'Gesits G1', plate: 'L 6551 VF', odometer: '15.820 KM', soh: 79, grade: 'Grade C', roadworthy: 'Perlu Servis', batteryStatus: '2 Baterai (SOH 79%)', startPrice: 6200000, currentBid: 6200000, bidStep: 100000, docs: 'STNK & BPKB Lengkap', notes: 'Handle rem kiri bengkok ringan, spion kanan lecet, ban belakang 60%.', isClosed: false, photos: [], bids: [] },
-                { id: 3, lotNumber: 'LOT #03', name: 'Gesits G1', plate: 'L 6582 VF', odometer: '9.310 KM', soh: 88, grade: 'Grade B', roadworthy: 'Layak Pakai', batteryStatus: '2 Baterai Normal (SOH 88%)', startPrice: 7400000, currentBid: 7400000, bidStep: 100000, docs: 'STNK & BPKB Lengkap', notes: 'Body samping kiri baret pemakaian, kondisi kelistrikan & belt normal.', isClosed: false, photos: [], bids: [] },
+                { id: 3, lotNumber: 'LOT #03', name: 'Gesits G1', plate: 'L 6582 VF', odometer: '9.310 KM', soh: 88, grade: 'Grade C', roadworthy: 'Perlu Servis', batteryStatus: '2 Baterai Normal (SOH 88%)', startPrice: 7400000, currentBid: 7400000, bidStep: 100000, docs: 'STNK & BPKB Lengkap', notes: 'Body samping kiri baret pemakaian, kondisi kelistrikan & belt normal.', isClosed: false, photos: [], bids: [] },
                 { id: 4, lotNumber: 'LOT #04', name: 'Gesits G1', plate: 'L 6619 VF', odometer: '18.900 KM', soh: 74, grade: 'Grade D', roadworthy: 'Perlu Perbaikan Berat', batteryStatus: '2 Baterai (SOH 74%)', startPrice: 5500000, currentBid: 5500000, bidStep: 100000, docs: 'STNK & BPKB Lengkap', notes: 'LCD speedometer redup, belt penggerak aus perlu ganti, ban depan botak.', isClosed: false, photos: [], bids: [] },
                 { id: 5, lotNumber: 'LOT #05', name: 'Gesits G1', plate: 'L 6643 VF', odometer: '14.120 KM', soh: 81, grade: 'Grade C', roadworthy: 'Perlu Servis', batteryStatus: '2 Baterai (SOH 81%)', startPrice: 6400000, currentBid: 6400000, bidStep: 100000, docs: 'STNK & BPKB Lengkap', notes: 'Sokbreker belakang kiri rembes ringan, jok sobek kecil 2cm.', isClosed: false, photos: [], bids: [] },
                 { id: 6, lotNumber: 'LOT #06', name: 'Gesits G1', plate: 'L 6678 VF', odometer: '11.050 KM', soh: 85, grade: 'Grade C', roadworthy: 'Perlu Servis', batteryStatus: '2 Baterai (SOH 85%)', startPrice: 6900000, currentBid: 6900000, bidStep: 100000, docs: 'STNK & BPKB Lengkap', notes: 'Tombol mode P agak keras, lampu sein belakang kanan mati.', isClosed: false, photos: [], bids: [] },
                 { id: 7, lotNumber: 'LOT #07', name: 'Gesits G1', plate: 'L 6712 VF', odometer: '16.430 KM', soh: 76, grade: 'Grade C', roadworthy: 'Perlu Servis', batteryStatus: '2 Baterai (SOH 76%)', startPrice: 6000000, currentBid: 6000000, bidStep: 100000, docs: 'STNK & BPKB Lengkap', notes: 'Komstir sedikit oblak, spakbor depan retak ujung, ban belakang tipis.', isClosed: false, photos: [], bids: [] },
-                { id: 8, lotNumber: 'LOT #08', name: 'Gesits G1', plate: 'L 6755 VF', odometer: '21.300 KM', soh: 68, grade: 'Grade D', roadworthy: 'Perlu Perbaikan Berat', batteryStatus: '2 Baterai (SOH 68%)', startPrice: 5100000, currentBid: 5100000, bidStep: 100000, docs: 'STNK & BPKB Lengkap', notes: 'Soket charger longgar, belt getas, bodi dek bawah baret dalam.', isClosed: false, photos: [], bids: [] },
+                { id: 8, lotNumber: 'LOT #08', name: 'Gesits G1', plate: 'L 6755 VF', odometer: '21.300 KM', soh: 68, grade: 'Grade C', roadworthy: 'Perlu Servis', batteryStatus: '2 Baterai (SOH 68%)', startPrice: 5100000, currentBid: 5100000, bidStep: 100000, docs: 'STNK & BPKB Lengkap', notes: 'Soket charger longgar, belt getas, bodi dek bawah baret dalam.', isClosed: false, photos: [], bids: [] },
                 { id: 9, lotNumber: 'LOT #09', name: 'Gesits G1', plate: 'L 6846 VF', odometer: '13.670 KM', soh: 80, grade: 'Grade C', roadworthy: 'Perlu Servis', batteryStatus: '2 Baterai (SOH 80%)', startPrice: 6300000, currentBid: 6300000, bidStep: 100000, docs: 'STNK & BPKB Lengkap', notes: 'Rem cakram belakang bunyi, kaca spion kiri retak sudut.', isClosed: false, photos: [], bids: [] },
-                { id: 10, lotNumber: 'LOT #10', name: 'Gesits G1', plate: 'L 6890 VF', odometer: '8.940 KM', soh: 90, grade: 'Grade B', roadworthy: 'Layak Pakai (Prima)', batteryStatus: '2 Baterai Normal (SOH 90%)', startPrice: 7600000, currentBid: 7600000, bidStep: 100000, docs: 'STNK & BPKB Lengkap', notes: 'Unit terawat, lecet minor pada cover knalpot/arm, siap pakai.', isClosed: false, photos: [], bids: [] }
+                { id: 10, lotNumber: 'LOT #10', name: 'Gesits G1', plate: 'L 6890 VF', odometer: '8.940 KM', soh: 90, grade: 'Grade C', roadworthy: 'Perlu Servis', batteryStatus: '2 Baterai Normal (SOH 90%)', startPrice: 7600000, currentBid: 7600000, bidStep: 100000, docs: 'STNK & BPKB Lengkap', notes: 'Unit terawat, lecet minor pada cover knalpot/arm, siap pakai.', isClosed: false, photos: [], bids: [] }
             ];
         }
 
@@ -3200,7 +3188,7 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
             const sched = getFormattedSchedule();
 
             let filtered = state.units.filter(u => {
-                if (state.currentFilter === 'Grade B' && u.grade !== 'Grade B') return false;
+                if (state.currentFilter === 'Grade C' && u.grade !== 'Grade C') return false;
                 if (state.currentFilter === 'Grade C' && u.grade !== 'Grade C') return false;
                 if (state.currentFilter === 'Grade D' && u.grade !== 'Grade D') return false;
                 if (state.currentFilter === 'has-bids' && u.bids.length === 0) return false;
@@ -3293,7 +3281,7 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
 
                     <div class="px-5 pb-5 space-y-2">
                         <button onclick="openAuctionModal(${u.id})" class="w-full py-2.5 px-4 rounded-xl font-bold text-sm transition-all flex items-center justify-center gap-2 ${u.isClosed ? 'bg-slate-200 text-slate-600' : 'bg-bsuTeal hover:bg-bsuTealDark text-white shadow-sm'}">
-                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Ajukan Penawaran
+                            <i class="fa-solid fa-file-signature"></i> Detail &amp; Pendaftaran Lelang
                         </button>
                         ${state.isAdminMode ? `
                         <div class="pt-2 border-t border-dashed border-slate-200 grid grid-cols-3 gap-1.5">
@@ -3340,7 +3328,7 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
                         <p class="font-mono font-extrabold text-slate-900">${escapeHtml(u.plate)}</p>
                     </td>
                     <td class="py-3 px-4">
-                        <span class="px-2 py-0.5 rounded text-[11px] font-bold ${u.grade === 'Grade D' ? 'bg-rose-100 text-rose-700' : (u.grade === 'Grade B' ? 'bg-emerald-100 text-emerald-700' : 'bg-amber-100 text-amber-800')}">${escapeHtml(u.grade)}</span>
+                        <span class="px-2 py-0.5 rounded text-[11px] font-bold ${u.grade === 'Grade D' ? 'bg-rose-100 text-rose-700' : (u.grade === 'Grade C' ? 'bg-emerald-100 text-emerald-700' : 'bg-amber-100 text-amber-800')}">${escapeHtml(u.grade)}</span>
                         <span class="ml-1 font-mono text-xs text-slate-600">SOH ${u.soh}%</span>
                     </td>
                     <td class="py-3 px-4 font-mono text-slate-600 font-semibold">${formatRupiah(u.startPrice)}</td>
@@ -3424,7 +3412,6 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
             state.activeGalleryIndex = 0;
             state.lastSubmittedOffer = null;
             document.getElementById('bid-confirmation-box').classList.add('hidden');
-            document.getElementById('custom-bid-input').value = '';
             updateModalContent();
             document.getElementById('auction-modal').classList.remove('hidden');
             document.body.classList.add('overflow-hidden');
@@ -3515,7 +3502,7 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
             gradeBadge.textContent = unit.grade;
             gradeBadge.className = unit.grade === 'Grade D'
                 ? 'px-2.5 py-0.5 rounded text-xs font-bold bg-rose-500/20 text-rose-300 border border-rose-500/40'
-                : (unit.grade === 'Grade B' ? 'px-2.5 py-0.5 rounded text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40' : 'px-2.5 py-0.5 rounded text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40');
+                : (unit.grade === 'Grade C' ? 'px-2.5 py-0.5 rounded text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40' : 'px-2.5 py-0.5 rounded text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40');
 
             renderModalGallery(unit);
 
@@ -3549,14 +3536,10 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
 
             document.getElementById('modal-bidding-controls').classList.toggle('hidden', unit.isClosed);
             document.getElementById('modal-ended-notice').classList.toggle('hidden', !unit.isClosed);
-            if (!unit.isClosed) {
-                const inputEl = document.getElementById('custom-bid-input');
-                if (!inputEl.value) inputEl.value = minNextBid.toLocaleString('id-ID');
-            } else {
-                document.getElementById('modal-winner-text').textContent = hasBids
-                    ? `Penawaran tertinggi oleh ${unit.bids[0].bidder} sebesar ${formatRupiah(unit.currentBid)}.`
-                    : 'Tidak ada penawaran masuk.';
-            }
+             
+                
+                
+             
 
             document.getElementById('bid-error-msg').classList.add('hidden');
             const historyContainer = document.getElementById('modal-bid-history');
@@ -3580,7 +3563,7 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
             const name = document.getElementById('bidder-name').value.trim();
             const wa = document.getElementById('bidder-wa').value.trim();
             const email = document.getElementById('bidder-email').value.trim();
-            const amount = parseRupiahInput(document.getElementById('custom-bid-input').value);
+           
             const notes = document.getElementById('bidder-notes').value.trim();
             const agreed = document.getElementById('bidder-agree-checkbox').checked;
             const errorMsg = document.getElementById('bid-error-msg');
@@ -3591,16 +3574,15 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
                 return;
             }
 
-            const minAllowed = unit.bids.length > 0 ? unit.currentBid + unit.bidStep : unit.startPrice;
-            if (!name || !wa || amount < minAllowed) {
-                errorMsg.textContent = `Pastikan Nama, WhatsApp terisi, dan nilai penawaran minimal ${formatRupiah(minAllowed)}.`;
+            
+            if (!name || !wa) {
+                errorMsg.textContent = 'Pastikan Nama lengkap dan Nomor WhatsApp terisi.';
                 errorMsg.classList.remove('hidden');
                 return;
             }
 
             errorMsg.classList.add('hidden');
-            const offer = { bidder: name, wa, email, amount, notes, time: getTimeNowString() };
-            unit.currentBid = amount;
+            const offer = { bidder: name, wa, email, notes, time: getTimeNowString() };
             unit.bids.unshift(offer);
             state.lastSubmittedOffer = { unitId: unit.id, ...offer };
 
@@ -3608,11 +3590,10 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
             updateStatsAndBadges();
             renderCatalog();
 
-            document.getElementById('custom-bid-input').value = (amount + unit.bidStep).toLocaleString('id-ID');
             document.getElementById('bidder-notes').value = '';
             updateModalContent();
 
-            document.getElementById('bid-confirmation-detail').textContent = `Atas nama ${name} (${wa}) sebesar ${formatRupiah(amount)} untuk ${unit.lotNumber} (${unit.plate}).`;
+            document.getElementById('bid-confirmation-detail').textContent = `Atas nama ${name} (${wa})  ${unit.lotNumber} (${unit.plate}).`;
             document.getElementById('bid-confirmation-box').classList.remove('hidden');
 
             const box = document.getElementById('modal-price-box');
@@ -3620,27 +3601,26 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
             void box.offsetWidth;
             box.classList.add('bid-flash');
 
-            showToast('Penawaran Tercatat!', `Penawaran ${formatRupiah(amount)} untuk ${unit.plate} tersimpan.`, 'success');
+            showToast('Pendaftaran Tercatat!', `Pendaftaran untuk ${unit.plate} tersimpan.`);
+            sendOfferToWhatsApp(true);
         }
 
-        function sendOfferToWhatsApp(useLast = false) {
+        function sendOfferToWhatsApp (useLast = false) {
             const unit = state.units.find(u => u.id === state.selectedUnitId);
             if (!unit) return;
-
             const agreed = document.getElementById('bidder-agree-checkbox').checked;
             if (!useLast && !agreed) {
                 showToast('Persetujuan Wajib', 'Centang kotak persetujuan ketentuan Live Online Auction BSU terlebih dahulu.', 'warning');
                 return;
             }
 
-            let name, wa, email, amount, notes;
+            let name, wa, email, notes;
             if (useLast && state.lastSubmittedOffer && state.lastSubmittedOffer.unitId === unit.id) {
-                ({ bidder: name, wa, email, amount, notes } = state.lastSubmittedOffer);
+                ({ bidder: name, wa, email, notes } = state.lastSubmittedOffer);
             } else {
                 name = document.getElementById('bidder-name').value.trim() || '(Belum diisi)';
                 wa = document.getElementById('bidder-wa').value.trim() || '-';
                 email = document.getElementById('bidder-email').value.trim() || '-';
-                amount = parseRupiahInput(document.getElementById('custom-bid-input').value) || unit.currentBid;
                 notes = document.getElementById('bidder-notes').value.trim() || '-';
             }
 
@@ -3648,7 +3628,7 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
             if (cleanWa.startsWith('0')) cleanWa = '62' + cleanWa.slice(1);
 
             const msg = [
-                `*PENGAJUAN PENAWARAN — LIVE ONLINE AUCTION BSU*`,
+                `*PENDAFTARAN LELANG 📋 Lelang Online BSU*`,
                 `*PT BAROKAH SINERGI UTAMA (Unit Usaha Koperasi Kopertim)*`,
                 `----------------------------------------`,
                 `• Unit / Lot : ${unit.lotNumber} — ${unit.name} (${unit.plate})`,
@@ -3656,10 +3636,9 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
                 `• Nama Peserta : ${name}`,
                 `• Nomor WhatsApp : ${wa}`,
                 `• Email : ${email || '-'}`,
-                `• *Nominal Penawaran : ${formatRupiah(amount)}*`,
                 `• Catatan : ${notes || '-'}`,
                 `----------------------------------------`,
-                `[✓] Saya telah membaca, memahami, dan menyetujui seluruh mekanisme & ketentuan Live Online Auction BSU (kondisi as-is, kelipatan min. Rp100.000, pelunasan 2x24 jam).`
+                `[✓] Saya telah membaca, memahami, dan menyetujui seluruh mekanisme & ketentuan Lelang Online BSU (kondisi as-is, kelipatan min. Rp100.000, pelunasan 2x24 jam).`
             ].join('\n');
 
             window.open(`https://wa.me/${cleanWa}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
