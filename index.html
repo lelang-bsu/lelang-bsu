@@ -1079,7 +1079,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 <button onclick="setFilter('all')" data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-bsuTeal text-white shadow-sm whitespace-nowrap" fdprocessedid="douh0e">Semua Unit (10)</button>
                 <button onclick="setFilter('Grade C')" data-filter="Grade C" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 whitespace-nowrap" fdprocessedid="vobtod">Grade C (9)</button>
                 <button onclick="setFilter('Grade D')" data-filter="Grade D" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 whitespace-nowrap" fdprocessedid="z3j3dl">Grade D (1)</button>
-                <button onclick="setFilter('has-bids')" data-filter="has-bids" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 whitespace-nowrap" fdprocessedid="femh15">Sudah Ada Penawaran</button>
+                <button onclick="setFilter('has-bids')" data-filter="has-bids" class=" hidden filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 whitespace-nowrap" fdprocessedid="femh15">Sudah Ada Penawaran</button>
             </div>
 
             <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
@@ -2008,6 +2008,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                                 <p id="modal-photo-caption" class="text-xs font-bold text-slate-800 truncate">IMG 20261107 112520</p>
                             </div>
                             <span class="text-[11px] text-slate-400 shrink-0">Klik foto untuk zoom</span>
+                            <a id="modal-pdf-link" href="#" target="_blank" rel="noopener noreferrer" class="hidden shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-teal-50 hover:bg-bsuTeal text-bsuTeal hover:text-white text-xs font-bold transition-colors">
+  <i class="fa-solid fa-file-pdf"></i> PDF
+</a>
                         </div>
 
                         <div id="modal-thumbnails" class="flex items-center gap-2 overflow-x-auto py-2 mt-1">
@@ -2179,12 +2182,12 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                                 <div class="flex items-start gap-2">
                                     <i class="fa-solid fa-circle-check text-emerald-600 text-base mt-0.5"></i>
                                     <div>
-                                        <p class="text-xs font-extrabold text-emerald-950">Penawaran Berhasil Tercatat!</p>
+                                        <p class="text-xs font-extrabold text-emerald-950">Pendaftaran Berhasil Tercatat!</p>
                                         <p id="bid-confirmation-detail" class="text-[11px] text-emerald-800 mt-0.5 leading-snug"></p>
                                     </div>
                                 </div>
                                 <button type="button" onclick="sendOfferToWhatsApp(true)" class="w-full py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs rounded-xl shadow flex items-center justify-center gap-2">
-                                    <i class="fa-brands fa-whatsapp text-base"></i> Kirim Bukti Penawaran ke WhatsApp Panitia
+                                    <i class="fa-brands fa-whatsapp text-base"></i> Kirim Bukti Pendaftaran ke WhatsApp Panitia
                                 </button>
                             </div>
 
@@ -2250,7 +2253,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                             </div>
                         </div>
 
-                        <div class="mt-4 pt-3 border-t border-slate-200">
+                        <div class="hidden mt-4 pt-3 border-t border-slate-200">
                             <div class="flex items-center justify-between mb-1.5">
                                 <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Penawaran Masuk (<span id="modal-bid-count">0</span>)</h4>
                                 <span class="text-[10px] text-bsuTeal font-bold">Terurut Tertinggi</span>
@@ -3138,10 +3141,8 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
         function updateStatsAndBadges() {
             const total = state.units.length;
             const totalBids = state.units.reduce((acc, u) => acc + u.bids.length, 0);
-            document.getElementById('stat-total-units').textContent = `${total} Unit`;
-            document.getElementById('stat-total-bids').textContent = `${totalBids} Bid`;
-            document.getElementById('catalog-count-badge').textContent = total;
-            document.getElementById('rekap-bids-badge').textContent = totalBids;
+            const elTotalBids = document.getElementById('stat-total-bids');
+if (elTotalBids) elTotalBids.textContent = `${totalBids} Bid`;
         }
 
         function setView(view) {
@@ -3264,17 +3265,15 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
 
                             <div class="mt-4 pt-3 border-t border-slate-100 flex items-end justify-between gap-2">
                                 <div class="min-w-0">
-                                    <p class="text-[11px] font-bold ${hasBids ? 'text-bsuTeal' : 'text-slate-500'}">
-                                        ${hasBids ? 'Penawaran Tertinggi Saat Ini' : 'Harga Pembuka'}
+                                    <p class="text-[11px] font-bold text-slate-500">
+  Harga Pembuka
                                     </p>
                                     <p class="text-lg sm:text-xl font-extrabold text-bsuTeal mt-0.5 font-mono tracking-tight">
                                         ${formatRupiah(u.currentBid)}
                                     </p>
-                                    ${hasBids ? `<p class="text-[10px] text-slate-500 truncate mt-0.5">Oleh: <strong class="text-slate-700">${escapeHtml(u.bids[0].bidder)}</strong></p>` : ''}
+                                    
                                 </div>
-                                <span class="inline-flex items-center gap-1 text-xs font-bold font-mono ${hasBids ? 'bg-teal-50 text-bsuTeal border border-bsuTeal/20' : 'bg-slate-100 text-slate-600'} px-2.5 py-1 rounded-lg shrink-0">
-                                    <i class="fa-solid fa-users text-[10px]"></i> ${u.bids.length} bid
-                                </span>
+                                
                             </div>
                         </div>
                     </div>
@@ -3490,6 +3489,32 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
         function updateModalContent() {
             const unit = state.units.find(u => u.id === state.selectedUnitId);
             if (!unit) return;
+            const unitPdfMap = {
+
+    1: 'pdf/Inspeksi Gesit PLN-watermark-1.pdf',
+    2: 'pdf/Inspeksi Gesit PLN-watermark-2.pdf',
+    3: 'pdf/Inspeksi Gesit PLN-watermark-3.pdf',
+    4: 'pdf/Inspeksi Gesit PLN-watermark-4.pdf',
+    5: 'pdf/Inspeksi Gesit PLN-watermark-5.pdf',
+    6: 'pdf/Inspeksi Gesit PLN-watermark-6.pdf',
+    7: 'pdf/Inspeksi Gesit PLN-watermark-7.pdf',
+    8: 'pdf/Inspeksi Gesit PLN-watermark-8.pdf',
+    9: 'pdf/Inspeksi Gesit PLN-watermark-9.pdf',
+    10: 'pdf/Inspeksi Gesit PLN-watermark-10.pdf',
+  };
+  const pdfLinkEl = document.getElementById('modal-pdf-link');
+  const rawPdfUrl = (unit && unit.pdfUrl) || unitPdfMap[unit && unit.id] || unitPdfMap[String(unit && unit.id)] || '';
+  const pdfUrl = rawPdfUrl ? encodeURI(rawPdfUrl) : '';
+  
+  if (pdfLinkEl) {
+    if (pdfUrl) {
+      pdfLinkEl.href = pdfUrl;
+      pdfLinkEl.classList.remove('hidden');
+    } else {
+      pdfLinkEl.removeAttribute('href');
+      pdfLinkEl.classList.add('hidden');
+    }
+  }
             const sched = getFormattedSchedule();
             const hasBids = unit.bids.length > 0;
             const minNextBid = hasBids ? unit.currentBid + unit.bidStep : unit.startPrice;
@@ -3521,12 +3546,13 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
             const leaderBadge = document.getElementById('modal-leader-badge');
             if (!hasBids) {
                 priceLabel.textContent = 'Harga Pembuka';
-                leaderBadge.textContent = 'Belum Ada Penawaran';
+                leaderBadge.textContent = '';
                 leaderBadge.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-200 text-slate-700';
             } else {
                 priceLabel.textContent = 'Penawaran Tertinggi Saat Ini';
-                leaderBadge.textContent = `Tertinggi: ${unit.bids[0].bidder}`;
+                leaderBadge.textContent ='';              
                 leaderBadge.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-bsuTeal text-white';
+                leaderBadge.classList.add('hidden');
             }
 
             document.getElementById('modal-bid-count').textContent = unit.bids.length;
@@ -3543,16 +3569,8 @@ https://contoh.com/minus-ban-retak.jpg" class="w-full px-3 py-2 bg-slate-900 bor
 
             document.getElementById('bid-error-msg').classList.add('hidden');
             const historyContainer = document.getElementById('modal-bid-history');
-            historyContainer.innerHTML = !hasBids
-                ? `<p class="text-xs text-slate-400 italic py-2 text-center">Belum ada penawaran untuk ${escapeHtml(unit.plate)}.</p>`
-                : unit.bids.map((b, idx) => `
-                    <div class="flex items-center justify-between px-3 py-2 rounded-xl text-xs ${idx === 0 ? 'bg-teal-50 border border-bsuTeal/30' : 'bg-slate-50 border border-slate-100'}">
-                        <div class="min-w-0 pr-2">
-                            <p class="font-bold text-slate-900 truncate">${escapeHtml(b.bidder)} ${idx === 0 ? '👑' : ''}</p>
-                            <p class="text-[10px] text-slate-500 font-mono">${escapeHtml(b.wa)} • ${escapeHtml(b.time)}</p>
-                        </div>
-                        <span class="font-extrabold font-mono text-bsuTeal shrink-0">${formatRupiah(b.amount)}</span>
-                    </div>`).join('');
+            historyContainer.innerHTML = '';
+                
         }
 
         async function submitBidForm(event) {
