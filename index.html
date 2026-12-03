@@ -3704,6 +3704,10 @@ if (elTotalBids) elTotalBids.textContent = `${totalBids} Bid`;
             state.isAdminMode = !state.isAdminMode;
             document.getElementById('admin-control-panel').classList.toggle('hidden', !state.isAdminMode);
             document.getElementById('admin-status-dot').className = state.isAdminMode ? 'w-2 h-2 rounded-full bg-emerald-400 animate-ping' : 'w-2 h-2 rounded-full bg-slate-400';
+            const downloadBtn = document.querySelector('button[onclick="downloadStandaloneHTML()"]');
+  if (downloadBtn) {
+    downloadBtn.classList.toggle('hidden', !state.isAdminMode);
+  }
             if (state.isAdminMode) {
                 document.getElementById('admin-auction-datetime').value = state.auctionDatetime;
                 document.getElementById('admin-wa-number').value = state.waNumber;
@@ -3711,6 +3715,32 @@ if (elTotalBids) elTotalBids.textContent = `${totalBids} Bid`;
             }
             if (state.currentView === 'catalog') renderCatalog();
         }
+        // 1. Pemicu shortcut keyboard (Ctrl + Alt + A)
+document.addEventListener('keydown', (e) => {
+  if (e.ctrlKey && e.altKey && e.key.toLowerCase() === 'a') {
+    e.preventDefault();
+    if (typeof toggleAdminMode === 'function') toggleAdminMode();
+  }
+});
+
+// 2. Pemicu klik 5 kali cepat pada <footer>
+let adminTapCount = 0;
+let adminTapTimer = null;
+const footerEl = document.querySelector('footer');
+if (footerEl) {
+  footerEl.addEventListener('click', () => {
+    adminTapCount += 1;
+    clearTimeout(adminTapTimer);
+    adminTapTimer = setTimeout(() => {
+      adminTapCount = 0;
+    }, 1500);
+
+    if (adminTapCount >= 5) {
+      adminTapCount = 0;
+      if (typeof toggleAdminMode === 'function') toggleAdminMode();
+    }
+  });
+}
 
         async function saveGlobalSettings() {
             const dt = document.getElementById('admin-auction-datetime').value;
