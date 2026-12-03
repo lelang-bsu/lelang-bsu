@@ -3489,19 +3489,18 @@ if (elTotalBids) elTotalBids.textContent = `${totalBids} Bid`;
         function updateModalContent() {
             const unit = state.units.find(u => u.id === state.selectedUnitId);
             if (!unit) return;
-            const unitPdfMap = {
-
-    1: 'pdf/Inspeksi Gesit PLN-watermark-1.pdf',
-    2: 'pdf/Inspeksi Gesit PLN-watermark-2.pdf',
-    3: 'pdf/Inspeksi Gesit PLN-watermark-3.pdf',
-    4: 'pdf/Inspeksi Gesit PLN-watermark-4.pdf',
-    5: 'pdf/Inspeksi Gesit PLN-watermark-5.pdf',
-    6: 'pdf/Inspeksi Gesit PLN-watermark-6.pdf',
-    7: 'pdf/Inspeksi Gesit PLN-watermark-7.pdf',
-    8: 'pdf/Inspeksi Gesit PLN-watermark-8.pdf',
-    9: 'pdf/Inspeksi Gesit PLN-watermark-9.pdf',
-    10: 'pdf/Inspeksi Gesit PLN-watermark-10.pdf',
-  };
+           const unitPdfMap = {
+  1: 'Inspeksi Gesit PLN-watermark-1.pdf',
+  2: 'Inspeksi Gesit PLN-watermark-2.pdf',
+  3: 'Inspeksi Gesit PLN-watermark-3.pdf',
+  4: 'Inspeksi Gesit PLN-watermark-4.pdf',
+  5: 'Inspeksi Gesit PLN-watermark-5.pdf',
+  6: 'Inspeksi Gesit PLN-watermark-6.pdf',
+  7: 'Inspeksi Gesit PLN-watermark-7.pdf',
+  8: 'Inspeksi Gesit PLN-watermark-8.pdf',
+  9: 'Inspeksi Gesit PLN-watermark-9.pdf',
+  10: 'Inspeksi Gesit PLN-watermark-10.pdf',
+};
   const pdfLinkEl = document.getElementById('modal-pdf-link');
   const rawPdfUrl = (unit && unit.pdfUrl) || unitPdfMap[unit && unit.id] || unitPdfMap[String(unit && unit.id)] || '';
   const pdfUrl = rawPdfUrl ? encodeURI(rawPdfUrl) : '';
